@@ -1,11 +1,6 @@
 {
   "terminy": [
     {
-      "data": "2026-11-18",
-      "opis": "środa 18 listopada 2026 r.",
-      "uwaga": "Uwaga! Trzecia środa miesiąca."
-    },
-    {
       "data": "2026-12-09",
       "opis": "środa 9 grudnia 2026 r.",
       "uwaga": ""
@@ -23,6 +18,11 @@
     {
       "data": "2027-03-10",
       "opis": "środa 10 marca 2027 r.",
+      "uwaga": ""
+    },
+    {
+      "data": "2027-04-14",
+      "opis": "środa 14 kwietnia 2027 r.",
       "uwaga": ""
     }
   ]
